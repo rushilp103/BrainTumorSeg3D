@@ -4,3 +4,4 @@ PROJECT.md
 .DS_Store
 __pycache__/
 wandb/
+/models/
