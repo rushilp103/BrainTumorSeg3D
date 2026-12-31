@@ -1,0 +1,518 @@
+{
+  "timestamp_utc": "2026-12-31T05:52:15.290932+00:00",
+  "mode": "seg-only",
+  "profile_name": "m4_pro_unet",
+  "system": {
+    "profile_name": "m4_pro_unet",
+    "hostname": "Rushils-MacBook-Pro.local",
+    "os_platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "cpu_model": "Apple M4 Pro",
+    "total_ram_gb": 24.0,
+    "accelerator": "mps",
+    "gpu_name": "Apple M4 Pro (Apple Silicon Unified GPU)",
+    "gpu_vram_total_gb": 24.0,
+    "pytorch_version": "2.15.0",
+    "monai_version": "1.6.2"
+  },
+  "backend": "custom_unet",
+  "device": "mps",
+  "subset_size": 25,
+  "seed": 42,
+  "warmup_cases": 1,
+  "vlm_model": null,
+  "vlm_endpoint": null,
+  "aggregate_seg_latency_sec": {
+    "mean": 1.093112,
+    "std": 0.213322,
+    "median": 1.1767
+  },
+  "aggregate_seg_peak_memory_gb": {
+    "mean": 1.0634,
+    "std": 0.0,
+    "median": 1.0634
+  },
+  "aggregate_end_to_end_sec": {
+    "mean": 1.093112,
+    "std": 0.213322,
+    "median": 1.1767
+  },
+  "aggregate_ttft_ms": null,
+  "aggregate_tokens_per_sec": null,
+  "cases": [
+    {
+      "case_id": "BraTS-GLI-02372-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.317,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 0.9122,
+      "volumes_ml": {
+        "WT": 140.015,
+        "TC": 23.553,
+        "ET": 18.796,
+        "ED": 116.462
+      },
+      "enhancing_to_wt_ratio": 0.134243,
+      "peak_axial_slice": 89,
+      "vlm": null,
+      "end_to_end_sec": 1.317
+    },
+    {
+      "case_id": "BraTS-GLI-02914-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1832,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 0.9991,
+      "volumes_ml": {
+        "WT": 94.481,
+        "TC": 59.606,
+        "ET": 39.052,
+        "ED": 34.875
+      },
+      "enhancing_to_wt_ratio": 0.413332,
+      "peak_axial_slice": 86,
+      "vlm": null,
+      "end_to_end_sec": 1.1832
+    },
+    {
+      "case_id": "BraTS-GLI-02072-102",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 0.7586,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 0.9993,
+      "volumes_ml": {
+        "WT": 93.798,
+        "TC": 29.437,
+        "ET": 28.237,
+        "ED": 64.361
+      },
+      "enhancing_to_wt_ratio": 0.301041,
+      "peak_axial_slice": 89,
+      "vlm": null,
+      "end_to_end_sec": 0.7586
+    },
+    {
+      "case_id": "BraTS-GLI-02206-104",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1446,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.0139,
+      "volumes_ml": {
+        "WT": 20.252,
+        "TC": 0.107,
+        "ET": 0.107,
+        "ED": 20.145
+      },
+      "enhancing_to_wt_ratio": 0.005283,
+      "peak_axial_slice": 116,
+      "vlm": null,
+      "end_to_end_sec": 1.1446
+    },
+    {
+      "case_id": "BraTS-GLI-02326-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.3215,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.0279,
+      "volumes_ml": {
+        "WT": 50.091,
+        "TC": 30.478,
+        "ET": 26.503,
+        "ED": 19.613
+      },
+      "enhancing_to_wt_ratio": 0.529097,
+      "peak_axial_slice": 67,
+      "vlm": null,
+      "end_to_end_sec": 1.3215
+    },
+    {
+      "case_id": "BraTS-GLI-02188-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.2497,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.0488,
+      "volumes_ml": {
+        "WT": 19.195,
+        "TC": 0.0,
+        "ET": 0.0,
+        "ED": 19.195
+      },
+      "enhancing_to_wt_ratio": 0.0,
+      "peak_axial_slice": 126,
+      "vlm": null,
+      "end_to_end_sec": 1.2497
+    },
+    {
+      "case_id": "BraTS-GLI-02152-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.2432,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.0532,
+      "volumes_ml": {
+        "WT": 33.213,
+        "TC": 10.491,
+        "ET": 9.544,
+        "ED": 22.722
+      },
+      "enhancing_to_wt_ratio": 0.287357,
+      "peak_axial_slice": 77,
+      "vlm": null,
+      "end_to_end_sec": 1.2432
+    },
+    {
+      "case_id": "BraTS-GLI-02845-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1941,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.045,
+      "volumes_ml": {
+        "WT": 14.866,
+        "TC": 0.0,
+        "ET": 0.0,
+        "ED": 14.866
+      },
+      "enhancing_to_wt_ratio": 0.0,
+      "peak_axial_slice": 102,
+      "vlm": null,
+      "end_to_end_sec": 1.1941
+    },
+    {
+      "case_id": "BraTS-GLI-02940-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1884,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.0654,
+      "volumes_ml": {
+        "WT": 22.24,
+        "TC": 4.236,
+        "ET": 4.201,
+        "ED": 18.004
+      },
+      "enhancing_to_wt_ratio": 0.188894,
+      "peak_axial_slice": 102,
+      "vlm": null,
+      "end_to_end_sec": 1.1884
+    },
+    {
+      "case_id": "BraTS-GLI-02289-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 0.8478,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.0747,
+      "volumes_ml": {
+        "WT": 63.279,
+        "TC": 10.121,
+        "ET": 7.935,
+        "ED": 53.158
+      },
+      "enhancing_to_wt_ratio": 0.125397,
+      "peak_axial_slice": 103,
+      "vlm": null,
+      "end_to_end_sec": 0.8478
+    },
+    {
+      "case_id": "BraTS-GLI-02806-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1775,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.0179,
+      "volumes_ml": {
+        "WT": 33.914,
+        "TC": 2.527,
+        "ET": 2.525,
+        "ED": 31.387
+      },
+      "enhancing_to_wt_ratio": 0.074453,
+      "peak_axial_slice": 105,
+      "vlm": null,
+      "end_to_end_sec": 1.1775
+    },
+    {
+      "case_id": "BraTS-GLI-02247-103",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1243,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.0248,
+      "volumes_ml": {
+        "WT": 13.613,
+        "TC": 0.003,
+        "ET": 0.003,
+        "ED": 13.61
+      },
+      "enhancing_to_wt_ratio": 0.00022,
+      "peak_axial_slice": 118,
+      "vlm": null,
+      "end_to_end_sec": 1.1243
+    },
+    {
+      "case_id": "BraTS-GLI-02726-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1769,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1025,
+      "volumes_ml": {
+        "WT": 21.237,
+        "TC": 0.504,
+        "ET": 0.504,
+        "ED": 20.733
+      },
+      "enhancing_to_wt_ratio": 0.023732,
+      "peak_axial_slice": 120,
+      "vlm": null,
+      "end_to_end_sec": 1.1769
+    },
+    {
+      "case_id": "BraTS-GLI-00008-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 0.7043,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1096,
+      "volumes_ml": {
+        "WT": 7.517,
+        "TC": 0.21,
+        "ET": 0.21,
+        "ED": 7.307
+      },
+      "enhancing_to_wt_ratio": 0.027937,
+      "peak_axial_slice": 76,
+      "vlm": null,
+      "end_to_end_sec": 0.7043
+    },
+    {
+      "case_id": "BraTS-GLI-02666-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.113,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1308,
+      "volumes_ml": {
+        "WT": 29.238,
+        "TC": 0.265,
+        "ET": 0.265,
+        "ED": 28.973
+      },
+      "enhancing_to_wt_ratio": 0.009064,
+      "peak_axial_slice": 67,
+      "vlm": null,
+      "end_to_end_sec": 1.113
+    },
+    {
+      "case_id": "BraTS-GLI-02160-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.2449,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.118,
+      "volumes_ml": {
+        "WT": 89.271,
+        "TC": 5.453,
+        "ET": 5.422,
+        "ED": 83.818
+      },
+      "enhancing_to_wt_ratio": 0.060736,
+      "peak_axial_slice": 72,
+      "vlm": null,
+      "end_to_end_sec": 1.2449
+    },
+    {
+      "case_id": "BraTS-GLI-02928-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1656,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1236,
+      "volumes_ml": {
+        "WT": 7.648,
+        "TC": 0.073,
+        "ET": 0.073,
+        "ED": 7.575
+      },
+      "enhancing_to_wt_ratio": 0.009545,
+      "peak_axial_slice": 107,
+      "vlm": null,
+      "end_to_end_sec": 1.1656
+    },
+    {
+      "case_id": "BraTS-GLI-02997-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 0.702,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1241,
+      "volumes_ml": {
+        "WT": 103.754,
+        "TC": 15.003,
+        "ET": 14.998,
+        "ED": 88.751
+      },
+      "enhancing_to_wt_ratio": 0.144553,
+      "peak_axial_slice": 104,
+      "vlm": null,
+      "end_to_end_sec": 0.702
+    },
+    {
+      "case_id": "BraTS-GLI-02205-102",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1075,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1314,
+      "volumes_ml": {
+        "WT": 12.303,
+        "TC": 0.024,
+        "ET": 0.024,
+        "ED": 12.279
+      },
+      "enhancing_to_wt_ratio": 0.001951,
+      "peak_axial_slice": 103,
+      "vlm": null,
+      "end_to_end_sec": 1.1075
+    },
+    {
+      "case_id": "BraTS-GLI-02839-100",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1679,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1323,
+      "volumes_ml": {
+        "WT": 7.913,
+        "TC": 0.0,
+        "ET": 0.0,
+        "ED": 7.913
+      },
+      "enhancing_to_wt_ratio": 0.0,
+      "peak_axial_slice": 121,
+      "vlm": null,
+      "end_to_end_sec": 1.1679
+    },
+    {
+      "case_id": "BraTS-GLI-02923-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1913,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1326,
+      "volumes_ml": {
+        "WT": 4.559,
+        "TC": 0.008,
+        "ET": 0.008,
+        "ED": 4.551
+      },
+      "enhancing_to_wt_ratio": 0.001755,
+      "peak_axial_slice": 100,
+      "vlm": null,
+      "end_to_end_sec": 1.1913
+    },
+    {
+      "case_id": "BraTS-GLI-02752-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 0.4657,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1392,
+      "volumes_ml": {
+        "WT": 13.139,
+        "TC": 0.009,
+        "ET": 0.009,
+        "ED": 13.13
+      },
+      "enhancing_to_wt_ratio": 0.000685,
+      "peak_axial_slice": 107,
+      "vlm": null,
+      "end_to_end_sec": 0.4657
+    },
+    {
+      "case_id": "BraTS-GLI-02162-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.239,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1484,
+      "volumes_ml": {
+        "WT": 22.929,
+        "TC": 0.828,
+        "ET": 0.827,
+        "ED": 22.101
+      },
+      "enhancing_to_wt_ratio": 0.036068,
+      "peak_axial_slice": 110,
+      "vlm": null,
+      "end_to_end_sec": 1.239
+    },
+    {
+      "case_id": "BraTS-GLI-02221-101",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1231,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1397,
+      "volumes_ml": {
+        "WT": 167.196,
+        "TC": 11.382,
+        "ET": 0.984,
+        "ED": 155.814
+      },
+      "enhancing_to_wt_ratio": 0.005885,
+      "peak_axial_slice": 105,
+      "vlm": null,
+      "end_to_end_sec": 1.1231
+    },
+    {
+      "case_id": "BraTS-GLI-03054-102",
+      "backend": "custom_unet",
+      "device": "mps",
+      "seg_latency_sec": 1.1767,
+      "seg_peak_memory_gb": 1.0634,
+      "nvidia_smi_peak_gb": null,
+      "process_rss_gb": 1.1399,
+      "volumes_ml": {
+        "WT": 185.628,
+        "TC": 23.362,
+        "ET": 18.541,
+        "ED": 162.266
+      },
+      "enhancing_to_wt_ratio": 0.099883,
+      "peak_axial_slice": 98,
+      "vlm": null,
+      "end_to_end_sec": 1.1767
+    }
+  ]
+}
